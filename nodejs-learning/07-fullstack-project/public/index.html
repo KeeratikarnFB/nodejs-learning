@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager — Node.js Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📋 Task Manager</h1>
+      <p class="subtitle">Mini Full Stack Project — Node.js + Express + JSON DB</p>
+    </header>
+
+    <!-- ฟอร์มสร้างงานใหม่ -->
+    <section class="add-task">
+      <input type="text" id="taskTitle" placeholder="ชื่องาน เช่น: ทำบทที่ 7 ให้จบ" autocomplete="off">
+      <input type="text" id="taskDesc" placeholder="รายละเอียด (ไม่จำเป็น)">
+      <button id="addBtn" onclick="addTask()">➕ เพิ่มงาน</button>
+    </section>
+
+    <!-- ตัวกรอง -->
+    <section class="filters">
+      <button class="filter active" data-filter="all" onclick="setFilter('all')">ทั้งหมด</button>
+      <button class="filter" data-filter="pending" onclick="setFilter('pending')">⏳ ยังไม่เสร็จ</button>
+      <button class="filter" data-filter="completed" onclick="setFilter('completed')">✅ เสร็จแล้ว</button>
+    </section>
+
+    <!-- รายการงาน -->
+    <section id="taskList" class="task-list">
+      <!-- งานจะถูก render ที่นี่ด้วย JavaScript -->
+    </section>
+
+    <!-- สถิติ -->
+    <footer class="stats">
+      <span id="statsText">กำลังโหลด...</span>
+    </footer>
+  </div>
+
+  <!-- แจ้งเตือน -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

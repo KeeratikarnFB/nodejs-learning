@@ -1,0 +1,9 @@
+# ไม่ต้อง commit โฟลเดอร์นี้ (ใหญ่มาก และสามารถสร้างใหม่ได้จาก npm install)
+node_modules/
+
+# ไฟล์ lock (อันนี้ควร commit จริงๆ แต่สำหรับ tutorial ขอเก็บไว้)
+# package-lock.json
+
+# ไฟล์ secret
+.env
+.env.local

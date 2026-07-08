@@ -1,0 +1,19 @@
+{
+  "name": "learning-npm",
+  "version": "1.0.0",
+  "description": "บทที่ 3: เรียนรู้ npm และ package.json",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "greet": "node index.js greet",
+    "test": "echo \"ยังไม่มี test\" && exit 0"
+  },
+  "keywords": ["learning", "nodejs"],
+  "author": "คุณ",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "lodash": "^4.17.21"
+  }
+}
