@@ -59,6 +59,11 @@ console.log(typeof isReady);   // "boolean"
 console.log(typeof user);      // "object"
 console.log(typeof nothing);   // "object" (เป็น historical bug ของ JS)
 
+// หมวด "เท่ากับ" (Equality)
+    == (เท่ากับแบบหละหลวม): JavaScript จะพยายามเป็นคนใจดี "แอบแปลงประเภทข้อมูล" (Type Coercion)
+        ให้มันเหมือนกันก่อน แล้วค่อยเทียบค่า ซึ่งความใจดีนี้แหละครับที่มักจะสร้างบั๊กประหลาดๆ
+    === (เท่ากับแบบเข้มงวด): JavaScript จะตรวจสอบ "ทั้งค่า และ ประเภทข้อมูล (Data Type)" ทุกอย่างต้องเป๊ะถึงจะยอมให้ผ่าน
+
 // ---- 4. ตัวดำเนินการ (Operators) ----
 // ตัวเลข: เหมือน PHP เป๊ะ (+, -, *, /, %)
 console.log("5 + 3 =", 5 + 3);   // 8
